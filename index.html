@@ -4,10 +4,13 @@
   <meta charset="UTF-8" />
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <meta name="viewport"
-    content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0" />
+    content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0"
+  />
 
   <link rel="stylesheet" href="./css/style.css" />
   <link rel="stylesheet" href="./css/Norm_block_model.css" />
+
+
 
   <title>Калькулятор купюр</title>
 </head>
@@ -19,111 +22,12 @@
 
       <div class="table">
 
-        <!-- 🔥 КАРТОЧКИ ВМЕСТО ТАБЛИЦЫ -->
+        <!-- 🔥 КАРТОЧКИ -->
         <div class="cards" id="bill-cards">
-
-          <!-- 5000 -->
-          <div class="card" data-value="5000">
-            <div class="card-row">
-              <span class="label">5000 ₽</span>
-              <input type="text" class="count" placeholder="Количество" inputmode="numeric">
-            </div>
-            <div class="card-total">Сумма: <span>0</span> ₽</div>
-          </div>
-
-          <!-- 2000 -->
-          <div class="card" data-value="2000">
-            <div class="card-row">
-              <span class="label">2000 ₽</span>
-              <input type="text" class="count" placeholder="Количество" inputmode="numeric">
-            </div>
-            <div class="card-total">Сумма: <span>0</span> ₽</div>
-          </div>
-
-          <!-- 1000 -->
-          <div class="card" data-value="1000">
-            <div class="card-row">
-              <span class="label">1000 ₽</span>
-              <input type="text" class="count" placeholder="Количество" inputmode="numeric">
-            </div>
-            <div class="card-total">Сумма: <span>0</span> ₽</div>
-          </div>
-
-          <!-- 500 -->
-          <div class="card" data-value="500">
-            <div class="card-row">
-              <span class="label">500 ₽</span>
-              <input type="text" class="count" placeholder="Количество" inputmode="numeric">
-            </div>
-            <div class="card-total">Сумма: <span>0</span> ₽</div>
-          </div>
-
-          <!-- 200 -->
-          <div class="card" data-value="200">
-            <div class="card-row">
-              <span class="label">200 ₽</span>
-              <input type="text" class="count" placeholder="Количество" inputmode="numeric">
-            </div>
-            <div class="card-total">Сумма: <span>0</span> ₽</div>
-          </div>
-
-          <!-- 100 -->
-          <div class="card" data-value="100">
-            <div class="card-row">
-              <span class="label">100 ₽</span>
-              <input type="text" class="count" placeholder="Количество" inputmode="numeric">
-            </div>
-            <div class="card-total">Сумма: <span>0</span> ₽</div>
-          </div>
-
-          <!-- 50 -->
-          <div class="card" data-value="50">
-            <div class="card-row">
-              <span class="label">50 ₽</span>
-              <input type="text" class="count" placeholder="Количество" inputmode="numeric">
-            </div>
-            <div class="card-total">Сумма: <span>0</span> ₽</div>
-          </div>
-
-          <!-- 10 -->
-          <div class="card" data-value="10">
-            <div class="card-row">
-              <span class="label">10 ₽</span>
-              <input type="text" class="count" placeholder="Количество" inputmode="numeric">
-            </div>
-            <div class="card-total">Сумма: <span>0</span> ₽</div>
-          </div>
-
-          <!-- 5 -->
-          <div class="card" data-value="5">
-            <div class="card-row">
-              <span class="label">5 ₽</span>
-              <input type="text" class="count" placeholder="Количество" inputmode="numeric">
-            </div>
-            <div class="card-total">Сумма: <span>0</span> ₽</div>
-          </div>
-
-          <!-- 2 -->
-          <div class="card" data-value="2">
-            <div class="card-row">
-              <span class="label">2 ₽</span>
-              <input type="text" class="count" placeholder="Количество" inputmode="numeric">
-            </div>
-            <div class="card-total">Сумма: <span>0</span> ₽</div>
-          </div>
-
-          <!-- 1 -->
-          <div class="card" data-value="1">
-            <div class="card-row">
-              <span class="label">1 ₽</span>
-              <input type="text" class="count" placeholder="Количество" inputmode="numeric">
-            </div>
-            <div class="card-total">Сумма: <span>0</span> ₽</div>
-          </div>
-
+          <!-- JS сам заполнит -->
         </div>
 
-        <!-- ИТОГ -->
+        <!-- 💰 ИТОГ -->
         <div class="summary">
           <p>Общая сумма: <span id="total-sum">0</span> ₽</p>
 
@@ -138,6 +42,7 @@
         </div>
 
       </div>
+
     </div>
   </div>
 
